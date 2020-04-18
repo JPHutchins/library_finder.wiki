@@ -43,7 +43,7 @@ By default the output printed to the terminal will display a file directory tree
             \KFA - contains 277 tracks in 40 albums            
 ```
 This format can be cumbersome to wade through which is why you will probably want to use it just for verifying subfolders that you suspect are libraries or to catch albums that may have strayed to the wrong save location.  For more comprehensive searches you will want to use the `--html` flag and view the results with a browser.
-### A more thorough search
+### A more thorough search using library_explorer
 library_finder is intended to be run on the root of drives.
 * `library_finder C: --tolerance 50 --html`
   * `--tolerance 50` allows for there to be up to 50 non-target file types (eg not audio) before the folder is discounted as a potential album.  The higher the tolerance the longer library_finder will take to complete.  Default tolerance is 2.
