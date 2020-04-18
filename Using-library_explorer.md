@@ -1,7 +1,7 @@
 ### Complete a thorough search
 library_finder is intended to be run on the root of drives.
 * `library_finder C: --tolerance 50 --html`
-  * `--tolerance 50` allows for there to be up to 50 non-target file types (eg not audio) before the folder is discounted as a potential album.  The higher the tolerance the longer library_finder will take to complete.  Default tolerance is 2.
+  * `--tolerance 50` allows for there to be up to 50 non-target file types (eg not audio) per subfolder before that particular subfolder is discounted as a potential album.  The higher the tolerance the longer library_finder will take to complete.  Default tolerance is 2.
   * `--html` directs the output to an HTML file to be opened with browser rather than printing the results to the terminal.
 ### Open library_explorer
 After library_finder has finished its search it will indicate that it has created an HTML file and will exit.
