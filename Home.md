@@ -10,5 +10,7 @@ Options:
 * `--help`Describe command line arguments and options.
 
 [Installation](https://github.com/JPHutchins/library_finder/wiki/Installation)
+
 [Command Line Usage](https://github.com/JPHutchins/library_finder/wiki/Command-Line-Usage)
-[Using librar_explorer](https://github.com/JPHutchins/library_finder/wiki/Using-library_explorer)
+
+[Using library_explorer](https://github.com/JPHutchins/library_finder/wiki/Using-library_explorer)
