@@ -1,4 +1,5 @@
 # Frontend: library_explorer
+- CSS and "vanilla" JavaScript ES6
 - library_finder/library_explorer/style.css
 - library_finder/library_explorer/script.js
 #### Dependencies
