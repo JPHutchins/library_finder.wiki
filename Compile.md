@@ -1,7 +1,20 @@
+Note: if you have made changes to the frontend (library_finder/library_explorer) then you need to run the python script at the root of the project: `python pre_compile_scipt.py`
+
+# Linux
+- Get the latest source code: `git clone https://www.github.com/JPHutchins/library_finder`
+- Move to source directory: `cd library_finder/library_finder`
+- Compile: `g++ -o library_finder -I ./ -O3 library_finder.cpp`
+
+# Mac OS
+- Get the latest source code: `git clone https://www.github.com/JPHutchins/library_finder`
+- Move to source directory: `cd library_finder/library_finder`
+- Compile: `clang++ -o library_finder -std=c++0x -I ./ -O3 library_finder.cpp`
+
 # Windows
 ### Dependencies 
 [Install](https://github.com/tronkko/dirent) dirent.h
 ### Compile in Visual Studio 2019  
+- Get the latest source code: `git clone https://www.github.com/JPHutchins/library_finder`
 #### For an .exe:
   From Solution Explorer, drop down library_finder and open library_finder.cpp
   Drop down Project and select library_finder Properties
@@ -10,6 +23,3 @@
 #### For unit testing:
   Complete the steps above but verify that Configuraiton Type is set to
     Static library (.lib)
-
-
-python script
