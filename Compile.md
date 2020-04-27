@@ -1,4 +1,4 @@
-Note: if you have made changes to the frontend (library_finder/library_explorer) then you need to run the python script at the root of the project: `python pre_compile_scipt.py`
+**Note:** if you have made changes to the **frontend (library_finder/library_explorer)** then you need to run the python script at the root of the project: `python pre_compile_scipt.py`
 
 # Linux
 - Get the latest source code: `git clone https://www.github.com/JPHutchins/library_finder`
