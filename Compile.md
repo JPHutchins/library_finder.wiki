@@ -14,7 +14,7 @@
 
 # Windows
 ### Dependencies 
-[Install](https://github.com/tronkko/dirent) dirent.h
+[dirent.h](https://github.com/tronkko/dirent) is included in the folder src/windows-dependencies
 ### Compile in Visual Studio 2019  
 - Get the latest source code: `git clone https://www.github.com/JPHutchins/library_finder`
 #### For an .exe:
