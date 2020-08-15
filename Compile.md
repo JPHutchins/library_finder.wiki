@@ -1,14 +1,16 @@
 **Note:** if you have made changes to the **frontend (library_finder/library_explorer)** then you need to run the python script at the root of the project: `python pre_compile_script.py`
 
+**Note:** if you are building a version where you want to use the actual source CSS and JS files make sure to also include them `-I ./library_explorer/src`
+
 # Linux
 - Get the latest source code: `git clone https://www.github.com/JPHutchins/library_finder`
 - Move to source directory: `cd library_finder/src`
-- Compile: `g++ -o library_finder -I ./ -O3 library_finder.cpp`
+- Compile: `g++ -o library_finder -I ./ -I ./library_explorer/strings -O3 library_finder.cpp`
 
 # Mac OS
 - Get the latest source code: `git clone https://www.github.com/JPHutchins/library_finder`
 - Move to source directory: `cd library_finder/src`
-- Compile: `clang++ -o library_finder -std=c++0x -I ./ -O3 library_finder.cpp`
+- Compile: `clang++ -o library_finder -std=c++0x -I ./ -I ./library_explorer/strings -O3 library_finder.cpp`
 
 # Windows
 ### Dependencies 
