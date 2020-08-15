@@ -2,12 +2,12 @@
 
 # Linux
 - Get the latest source code: `git clone https://www.github.com/JPHutchins/library_finder`
-- Move to source directory: `cd library_finder/library_finder`
+- Move to source directory: `cd library_finder/src`
 - Compile: `g++ -o library_finder -I ./ -O3 library_finder.cpp`
 
 # Mac OS
 - Get the latest source code: `git clone https://www.github.com/JPHutchins/library_finder`
-- Move to source directory: `cd library_finder/library_finder`
+- Move to source directory: `cd library_finder/src`
 - Compile: `clang++ -o library_finder -std=c++0x -I ./ -O3 library_finder.cpp`
 
 # Windows
