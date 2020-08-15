@@ -1,6 +1,6 @@
 **Note:** if you have made changes to the **frontend (library_finder/library_explorer)** then you need to run the python script at the root of the project: `python pre_compile_script.py`
 
-**Note:** if you are building a version where you want to use the actual source CSS and JS files make sure to also include them `-I ./library_explorer/src`
+**Note:** if you are building a version where you want to use the actual source CSS and JS files set `DEVELOPMENT = true` in library.cpp and make sure to also include the CSS and JS `-I ./library_explorer/src`
 
 # Linux
 - Get the latest source code: `git clone https://www.github.com/JPHutchins/library_finder`
